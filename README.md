@@ -50,7 +50,3 @@ Issues, feedback, and pull requests are welcome. If you spot an edge case or wan
 ## License
 
 Distributed under the [MIT License](./LICENSE).
-
-```
-
-```
